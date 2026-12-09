@@ -87,19 +87,19 @@
 
     /* Translucent Frosted Glass Registration Card */
     .alpine-card {
-      background: linear-gradient(145deg, rgba(16, 24, 34, 0.38), rgba(10, 16, 24, 0.24));
+      background: linear-gradient(145deg, rgba(16, 24, 34, 0.42), rgba(10, 16, 24, 0.28));
       backdrop-filter: blur(20px) saturate(140%);
       -webkit-backdrop-filter: blur(20px) saturate(140%);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
 
     /* Translucent Glass Form Inputs */
     .alpine-input {
-      background: rgba(10, 16, 24, 0.36);
+      background: rgba(10, 16, 24, 0.42);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.26);
+      border: 1px solid rgba(255, 255, 255, 0.24);
       color: #ffffff;
       transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     }
@@ -108,7 +108,7 @@
     }
     .alpine-input:focus {
       outline: none;
-      background: rgba(10, 16, 24, 0.56);
+      background: rgba(10, 16, 24, 0.62);
       border-color: var(--mint);
       box-shadow: 0 0 0 3px rgba(16, 232, 138, 0.22);
     }
@@ -119,7 +119,7 @@
 
     .depth-blur-text {
       filter: blur(1.4px);
-      opacity: 0.82;
+      opacity: 0.78;
       transition: filter 0.35s ease, opacity 0.35s ease;
     }
     .depth-blur-text:hover {
@@ -132,16 +132,16 @@
 
   <div id="cursor-glow" class="hidden md:block"></div>
 
-  <!-- ================= HERO SECTION (CHINYALISAUR BACKDROP) ================= -->
+  <!-- ================= HERO SECTION (MOUNTAIN BACKDROP) ================= -->
   <section id="hero" class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
 
     <div id="layer-bg" class="parallax-layer absolute inset-0 -z-20 scale-110">
       <img
-        src="chinyalisaur.jpg"
-        alt="Chinyalisaur Valley and Airstrip, Uttarkashi"
-        class="w-full h-full object-cover object-center brightness-95 contrast-105"
+        src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85"
+        alt="Uttarkashi Himalayan Mountain Peaks"
+        class="w-full h-full object-cover object-center brightness-90 contrast-105"
       />
-      <div class="absolute inset-0 bg-gradient-to-b from-[#0f172a]/50 via-black/15 to-[#141c24]"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-[#334b5c]/55 via-transparent to-[#141c24]"></div>
     </div>
 
     <!-- Top Header: YUYUTSU Logo + Event Location & Organizer + Language Toggle -->
@@ -157,7 +157,7 @@
           </a>
 
           <div class="flex flex-col gap-1">
-            <div class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-white bg-black/35 backdrop-blur-md px-3 py-1 rounded-full border border-white/25 w-fit">
+            <div class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-white bg-black/40 backdrop-blur-md px-3 py-1 rounded-full border border-white/20 w-fit">
               <svg class="w-3.5 h-3.5 text-[#10e88a] shrink-0" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
               </svg>
@@ -174,7 +174,7 @@
         <nav class="flex items-center gap-3 sm:gap-6 text-xs sm:text-sm font-semibold tracking-wide text-white drop-shadow">
           <a href="#track-info" data-i18n="navTrack" class="hidden md:inline hover:text-[#10e88a] transition">Detailed track</a>
           <a href="#heroes" data-i18n="navHeroes" class="hidden lg:inline hover:text-[#10e88a] transition">Heroes</a>
-          <a href="#register" data-i18n="navRegister" class="px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-white/20 backdrop-blur-md border border-white/30 hover:bg-[#10e88a] hover:text-[#141c24] hover:border-[#10e88a] transition font-bold">
+          <a href="#register" data-i18n="navRegister" class="px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 hover:bg-[#10e88a] hover:text-[#141c24] hover:border-[#10e88a] transition font-bold">
             Register Now
           </a>
 
@@ -251,7 +251,7 @@
           </div>
 
           <p id="peak-desc" class="mt-3 text-xs sm:text-sm text-white max-w-xs font-medium drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)]">
-            High-altitude pine & rock trail overlooking the Chinyalisaur valley & airstrip.
+            High-altitude pine & rock trail overlooking the Tehri reservoir basin.
           </p>
 
           <svg class="hidden lg:block w-36 h-24 mt-2 text-white/85" viewBox="0 0 140 90" fill="none">
@@ -309,8 +309,8 @@
   </section>
 
   <!-- ================= TRANSLUCENT EMAIL OTP REGISTRATION SECTION ================= -->
-  <section id="register" class="relative py-16 sm:py-24 px-4 sm:px-8 bg-cover bg-center bg-fixed"
-    style="background-image: linear-gradient(to bottom, #141c24, rgba(15, 23, 34, 0.35), #141c24), url('chinyalisaur.jpg');">
+  <section id="register" class="relative py-16 sm:py-24 px-4 sm:px-8 bg-cover bg-center"
+    style="background-image: linear-gradient(to bottom, #141c24, rgba(20, 28, 36, 0.52), #141c24), url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=80');">
 
     <div class="max-w-xl mx-auto alpine-card rounded-2xl p-6 sm:p-10">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -482,7 +482,7 @@
         errInvalidPhone: "Please enter a valid 10-digit mobile number starting with 6-9.",
         errNetwork: "Network error. Please check your connection and try again.",
         checkpoints: [
-          { name: "Chinyalisaur<br />Crest", elev: "2231 mt.", desc: "High-altitude pine & rock trail overlooking the Chinyalisaur valley & airstrip." },
+          { name: "Chinyalisaur<br />Crest", elev: "2231 mt.", desc: "High-altitude pine & rock trail overlooking the Tehri reservoir basin." },
           { name: "Dharasu<br />Ridge", elev: "1940 mt.", desc: "Steep mountain switchbacks along the Bhagirathi river valley." },
           { name: "Uttarkashi<br />Summit", elev: "2680 mt.", desc: "Panoramic Garhwal Himalayan ridge line and final descent." }
         ]
@@ -538,7 +538,7 @@
         errInvalidPhone: "कृपया 6-9 से शुरू होने वाला 10-अंकीय मान्य मोबाइल नंबर दर्ज करें।",
         errNetwork: "नेटवर्क त्रुटि। कृपया अपना इंटरनेट जांचें और पुनः प्रयास करें।",
         checkpoints: [
-          { name: "चिन्यालीसौड़<br />शिखर", elev: "2231 मी.", desc: "चिन्यालीसौड़ घाटी और हवाई पट्टी के ऊपर ऊँचाई वाला चीड़ और पथरीला मार्ग।" },
+          { name: "चिन्यालीसौड़<br />शिखर", elev: "2231 मी.", desc: "चिन्यालीसौड़ घाटी और टिहरी झील क्षेत्र के ऊपर ऊँचाई वाला चीड़ और पथरीला मार्ग।" },
           { name: "धरासू<br />पर्वत कटक", elev: "1940 मी.", desc: "भागीरथी नदी घाटी के साथ खड़ी पहाड़ी चढ़ाई और मोड़।" },
           { name: "उत्तरकाशी<br />शीर्ष", elev: "2680 मी.", desc: "गढ़वाल हिमालय का विहंगम दृश्य और अंतिम ढलान।" }
         ]
@@ -562,7 +562,6 @@
       document.documentElement.lang = lang;
       const t = translations[lang];
 
-      // Update active toggle pill styling
       const enBtn = document.getElementById("langEnBtn");
       const hiBtn = document.getElementById("langHiBtn");
       if (lang === "en") {
@@ -573,13 +572,11 @@
         enBtn.className = "px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-extrabold transition text-white/85 hover:text-white";
       }
 
-      // Translate all elements with data-i18n
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const key = el.getAttribute("data-i18n");
         if (t[key]) el.innerHTML = t[key];
       });
 
-      // Translate all input placeholders with data-i18n-placeholder
       document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
         const key = el.getAttribute("data-i18n-placeholder");
         if (t[key]) el.setAttribute("placeholder", t[key]);
