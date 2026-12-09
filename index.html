@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>YUYUTSU Mountain Marathon — Chinyalisaur, Uttarkashi</title>
-  <!-- Uses your logo as the browser tab icon too -->
   <link rel="icon" type="image/png" href="logo.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -29,13 +28,11 @@
       font-family: 'Montserrat', sans-serif;
     }
 
-    /* Vertical Editorial Spine (Desktop/Tablet) */
     .vertical-text {
       writing-mode: vertical-rl;
       text-orientation: mixed;
     }
 
-    /* Cursor Spotlight Glow */
     #cursor-glow {
       position: fixed;
       width: 420px;
@@ -48,13 +45,11 @@
       transition: opacity 0.3s ease;
     }
 
-    /* Parallax Layers */
     .parallax-layer {
       will-change: transform;
       transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    /* Diagonal Cut Section matching Reference Aesthetic */
     .diagonal-hero-bottom {
       clip-path: polygon(0 0, 100% 34%, 100% 100%, 0% 100%);
     }
@@ -64,7 +59,6 @@
       }
     }
 
-    /* Dashed Altitude Connector Line */
     .altitude-curve {
       stroke-dasharray: 5 5;
       animation: dashFlow 22s linear infinite;
@@ -73,7 +67,6 @@
       to { stroke-dashoffset: -200; }
     }
 
-    /* Coral Hero CTA Button */
     .btn-hero {
       background-color: var(--coral);
       color: #141c24;
@@ -92,7 +85,6 @@
       cursor: not-allowed;
     }
 
-    /* Frosted Registration Card */
     .alpine-card {
       background: rgba(20, 28, 36, 0.88);
       backdrop-filter: blur(18px);
@@ -113,7 +105,6 @@
       box-shadow: 0 0 0 3px rgba(16, 232, 138, 0.18);
     }
 
-    /* Soft Blur Depth Text (Background Peak Label) */
     .depth-blur-text {
       filter: blur(1.4px);
       opacity: 0.72;
@@ -127,28 +118,23 @@
 </head>
 <body class="antialiased selection:bg-[#10e88a] selection:text-[#141c24]">
 
-  <!-- Cursor Ambient Glow (Hidden on touch devices) -->
   <div id="cursor-glow" class="hidden md:block"></div>
 
-  <!-- ================= HERO SECTION (ALPINE RIDGE) ================= -->
+  <!-- ================= HERO SECTION ================= -->
   <section id="hero" class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
 
-    <!-- Layer 1: Distant Mountain Peaks (Background Parallax) -->
     <div id="layer-bg" class="parallax-layer absolute inset-0 -z-20 scale-110">
       <img
         src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85"
         alt="Uttarkashi Himalayan Mountain Peaks"
         class="w-full h-full object-cover object-center brightness-90 contrast-105"
       />
-      <!-- Atmospheric Mist Gradient -->
       <div class="absolute inset-0 bg-gradient-to-b from-[#334b5c]/55 via-transparent to-[#141c24]"></div>
     </div>
 
-    <!-- Top Header: YUYUTSU Logo + Event Location & Organizer + Nav -->
+    <!-- Top Header: YUYUTSU Logo + Event Location & Organizer -->
     <header class="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-8 pt-5">
       <div class="flex flex-wrap items-center justify-between gap-4">
-
-        <!-- Left: YUYUTSU Logo + Location & Organizer Info -->
         <div class="flex items-center gap-3.5 sm:gap-4">
           <a href="#" class="shrink-0 group">
             <img
@@ -159,7 +145,6 @@
           </a>
 
           <div class="flex flex-col gap-1">
-            <!-- Event Location Pill -->
             <div class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-white bg-black/40 backdrop-blur-md px-3 py-1 rounded-full border border-white/15 w-fit">
               <svg class="w-3.5 h-3.5 text-[#10e88a] shrink-0" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
@@ -167,14 +152,12 @@
               <span>Chinyalisaur, Uttarkashi</span>
             </div>
 
-            <!-- Organizer Tag -->
             <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-amber-300/95 pl-1 drop-shadow">
               Organizer: <span class="text-white">YUYUTSU</span>
             </p>
           </div>
         </div>
 
-        <!-- Right: Minimalist Navigation -->
         <nav class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm font-semibold tracking-wide text-white/95">
           <a href="#track-info" class="hover:text-[#10e88a] transition">Detailed track</a>
           <a href="#heroes" class="hidden sm:inline hover:text-[#10e88a] transition">Heroes</a>
@@ -182,11 +165,10 @@
             Register Now
           </a>
         </nav>
-
       </div>
     </header>
 
-    <!-- Left Vertical Editorial Spine (Desktop/Tablet) -->
+    <!-- Left Vertical Editorial Spine -->
     <div class="hidden md:flex fixed left-6 top-36 z-20 flex-col items-center gap-4 pointer-events-none">
       <div class="w-px h-10 bg-white/40"></div>
       <p class="vertical-text text-[11px] font-bold tracking-[0.25em] uppercase text-white/80">
@@ -197,9 +179,7 @@
     <!-- Center Interactive Mountain Stage -->
     <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-10 my-auto pt-6 pb-28 md:pb-36 grid grid-cols-1 lg:grid-cols-12 items-center gap-8">
 
-      <!-- Left/Center Depth-of-Field Peak Callout + Runner Visual -->
       <div class="lg:col-span-7 relative flex flex-col items-center lg:items-start">
-        <!-- Blurred Distant Peak Label -->
         <div id="layer-mid" class="parallax-layer depth-blur-text select-none mb-2 lg:ml-14 text-center lg:text-left">
           <p class="display-font text-2xl sm:text-4xl font-extrabold text-white leading-tight drop-shadow">
             Bhagirathi Valley<br />Upper Ridge
@@ -210,7 +190,6 @@
           </div>
         </div>
 
-        <!-- Trail Runner Feature Frame -->
         <div id="layer-fg" class="parallax-layer relative w-full max-w-md sm:max-w-lg rounded-2xl overflow-hidden shadow-2xl border border-white/20 group">
           <img
             src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1200&q=85"
@@ -227,14 +206,13 @@
         </div>
       </div>
 
-      <!-- Right Elevation Checkpoint Selector (Mint Green Pill) -->
+      <!-- Right Elevation Checkpoint Selector -->
       <div class="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left">
         <div id="checkpoint-box" class="parallax-layer relative">
           <h1 id="peak-name" class="display-font text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.05] drop-shadow-md">
             Chinyalisaur<br />Crest
           </h1>
 
-          <!-- Mint Green Interactive Elevation Pill -->
           <div class="mt-4 inline-flex items-center bg-[#10e88a] text-[#141c24] rounded-sm shadow-lg overflow-hidden">
             <button id="prevPeak" aria-label="Previous checkpoint" class="px-3.5 py-2 hover:bg-black/10 transition font-black text-xs">
               ◀
@@ -251,7 +229,6 @@
             High-altitude pine & rock trail overlooking the Tehri reservoir basin.
           </p>
 
-          <!-- Dashed SVG Path pointing down toward ridge -->
           <svg class="hidden lg:block w-36 h-24 mt-2 text-white/75" viewBox="0 0 140 90" fill="none">
             <path d="M 35 2 Q 45 55 5 88" stroke="currentColor" stroke-width="1.8" class="altitude-curve" />
           </svg>
@@ -276,8 +253,7 @@
           </div>
         </div>
 
-        <!-- Signature Coral CTA Button -->
-        <a href="#register" id="magnetic-cta"
+        <a href="#register"
           class="btn-hero px-8 py-4 rounded-sm text-xs sm:text-sm uppercase inline-block text-center w-full md:w-auto">
           I WANT TO BE A HERO
         </a>
@@ -301,13 +277,13 @@
         <p class="display-font text-lg sm:text-2xl font-extrabold text-amber-300 mt-1">YUYUTSU</p>
       </div>
       <div class="p-5 rounded-xl bg-white/[0.03] border border-white/10">
-        <p class="text-xs text-slate-400 uppercase tracking-wider">Registration</p>
-        <p class="display-font text-lg sm:text-2xl font-extrabold text-[#ff5858] mt-1">OTP Verified</p>
+        <p class="text-xs text-slate-400 uppercase tracking-wider">Verification</p>
+        <p class="display-font text-lg sm:text-2xl font-extrabold text-[#ff5858] mt-1">Email OTP</p>
       </div>
     </div>
   </section>
 
-  <!-- ================= OTP MARATHON REGISTRATION SECTION ================= -->
+  <!-- ================= EMAIL OTP REGISTRATION SECTION ================= -->
   <section id="register" class="relative py-16 sm:py-24 px-4 sm:px-8 bg-cover bg-center"
     style="background-image: linear-gradient(to bottom, #141c24, rgba(20,28,36,0.88), #141c24), url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=80');">
 
@@ -319,7 +295,7 @@
 
       <h2 class="display-font text-2xl sm:text-3xl font-extrabold text-white">Runner Registration</h2>
       <p class="text-xs sm:text-sm text-slate-300 mt-1 mb-7">
-        Verify your 10-digit mobile number with an SMS OTP to lock your marathon slot.
+        Verify your email via 6-digit OTP and enter your contact details to save your slot.
       </p>
 
       <form id="marathonForm" class="space-y-5">
@@ -341,44 +317,42 @@
             class="alpine-input w-full px-4 py-3.5 rounded-lg text-sm" />
         </div>
 
-        <!-- 3. Phone Number (10-digit Indian Mobile + OTP) -->
+        <!-- 3. Phone Number (10-digit valid mobile saved to Sheet) -->
         <div>
           <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Phone Number (+91)
           </label>
+          <input type="tel" id="phone" maxlength="10" pattern="[6-9][0-9]{9}" required
+            placeholder="10-digit mobile number"
+            class="alpine-input w-full px-4 py-3.5 rounded-lg text-sm" />
+        </div>
+
+        <!-- 4. Email Address + Send OTP Button -->
+        <div>
+          <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
+            Email Address (For OTP Verification)
+          </label>
           <div class="flex flex-col sm:flex-row gap-2.5">
-            <input type="tel" id="phone" maxlength="10" pattern="[6-9][0-9]{9}" required
-              placeholder="10-digit mobile number"
+            <input type="email" id="email" required placeholder="you@example.com"
               class="alpine-input flex-1 px-4 py-3.5 rounded-lg text-sm" />
             <button type="button" id="sendOtpBtn"
               class="px-5 py-3.5 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-[#10e88a] text-[#141c24] hover:brightness-110 transition shrink-0">
               Send OTP
             </button>
           </div>
-          <div id="recaptcha-container"></div>
         </div>
 
-        <!-- OTP Input Box (Revealed after sending OTP) -->
-        <div id="otpSection" class="hidden p-4 rounded-xl bg-black/40 border border-[#10e88a]/40 space-y-3">
+        <!-- 5. 6-Digit Email OTP Input Box (Revealed once OTP is sent) -->
+        <div id="otpSection" class="hidden p-4 rounded-xl bg-black/40 border border-[#10e88a]/40 space-y-2.5">
           <label for="otpCode" class="block text-xs font-semibold text-[#10e88a]">
-            Enter 6-Digit SMS OTP
+            Enter 6-Digit OTP Sent to Your Email
           </label>
-          <div class="flex gap-2.5">
-            <input type="text" id="otpCode" maxlength="6" inputmode="numeric" placeholder="••••••"
-              class="alpine-input flex-1 px-4 py-3 rounded-lg text-center tracking-[0.45em] font-bold text-base" />
-            <button type="button" id="verifyOtpBtn"
-              class="px-5 py-3 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-white text-[#141c24] hover:bg-slate-200 transition">
-              Verify
-            </button>
-          </div>
+          <input type="text" id="otpCode" maxlength="6" inputmode="numeric" placeholder="••••••"
+            class="alpine-input w-full px-4 py-3 rounded-lg text-center tracking-[0.5em] font-bold text-base" />
+          <p class="text-[11px] text-slate-400">Check your inbox (or spam folder) and enter the 6-digit code above.</p>
         </div>
 
-        <!-- Verified Status Pill -->
-        <div id="verifiedBadge" class="hidden items-center gap-2 text-xs font-bold text-[#10e88a] bg-[#10e88a]/10 border border-[#10e88a]/30 px-4 py-3 rounded-lg">
-          <span>✓ Mobile Number Verified via OTP</span>
-        </div>
-
-        <!-- 4. Current Profession (Conditional Text Box) -->
+        <!-- 6. Current Profession (Conditional Text Box) -->
         <div>
           <label for="professionSelect" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Current Profession
@@ -391,7 +365,6 @@
           </select>
         </div>
 
-        <!-- Conditional Typing Space when "Yes" is selected -->
         <div id="customProfessionBox" class="hidden">
           <label for="customProfession" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Specify Your Profession
@@ -400,10 +373,10 @@
             class="alpine-input w-full px-4 py-3.5 rounded-lg text-sm" />
         </div>
 
-        <!-- Submit Button (Unlocks after OTP verification) -->
+        <!-- Submit Button (Unlocks once 6-digit OTP is entered) -->
         <button type="submit" id="submitBtn" disabled
           class="btn-hero w-full py-4 rounded-lg text-xs sm:text-sm uppercase mt-2">
-          Complete Registration
+          Verify OTP & Complete Registration
         </button>
 
         <p id="statusMsg" class="text-xs text-center font-semibold pt-1"></p>
@@ -419,35 +392,16 @@
         <span>© 2026 YUYUTSU • Chinyalisaur, Uttarkashi</span>
       </div>
 
-      <!-- Bottom-Right Small Credit -->
       <p class="text-[11px] tracking-wide text-slate-400/80 sm:ml-auto">
         made with love by <span class="text-slate-200 font-semibold">Rishabh Dimri</span>
       </p>
     </div>
   </footer>
 
-  <!-- ================= SCRIPTS: PARALLAX + FIREBASE OTP + GOOGLE DRIVE ================= -->
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getAuth, RecaptchaVerifier, signInWithPhoneNumber } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-
-    // 1. PASTE YOUR FIREBASE CONFIG HERE
-    const firebaseConfig = {
-  apiKey: "AIzaSyCj3h-0p7LXCwa3mIu7F15AKFmDNNYjqEk",
-  authDomain: "marathon-registration-da5fb.firebaseapp.com",
-  projectId: "marathon-registration-da5fb",
-  storageBucket: "marathon-registration-da5fb.firebasestorage.app",
-  messagingSenderId: "539125559593",
-  appId: "1:539125559593:web:a841adc42db56847e74738",
-  measurementId: "G-0HT468K98N"
-};
-
-
-    // 2. PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
-    const GOOGLE_SCRIPT_HERE = "https://script.google.com/macros/s/AKfycbyX71c2rD7c2o4zHl0c6_z6uL4NfH9qK_t6vY88Q0_8zJt759Q/exec";
-
-    const app = initializeApp(firebaseConfig);
-    const auth = getAuth(app);
+  <!-- ================= SCRIPTS: PARALLAX + EMAIL OTP + GOOGLE DRIVE ================= -->
+  <script>
+    // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
+    const GOOGLE_SCRIPT_URL = "YOUR_WEB_APP_URL_HERE";
 
     /* ---------- INTERACTIVE CHECKPOINT SLIDER ---------- */
     const checkpoints = [
@@ -499,13 +453,13 @@
     const nameInput = document.getElementById("name");
     const ageInput = document.getElementById("age");
     const phoneInput = document.getElementById("phone");
+    const emailInput = document.getElementById("email");
+    const sendOtpBtn = document.getElementById("sendOtpBtn");
+    const otpSection = document.getElementById("otpSection");
+    const otpCodeInput = document.getElementById("otpCode");
     const profSelect = document.getElementById("professionSelect");
     const customBox = document.getElementById("customProfessionBox");
     const customInput = document.getElementById("customProfession");
-    const sendOtpBtn = document.getElementById("sendOtpBtn");
-    const otpSection = document.getElementById("otpSection");
-    const verifyOtpBtn = document.getElementById("verifyOtpBtn");
-    const verifiedBadge = document.getElementById("verifiedBadge");
     const submitBtn = document.getElementById("submitBtn");
     const statusMsg = document.getElementById("statusMsg");
 
@@ -530,6 +484,11 @@
       phoneInput.value = phoneInput.value.replace(/\D/g, "").slice(0, 10);
     });
 
+    otpCodeInput.addEventListener("input", () => {
+      otpCodeInput.value = otpCodeInput.value.replace(/\D/g, "").slice(0, 6);
+      submitBtn.disabled = otpCodeInput.value.length !== 6;
+    });
+
     profSelect.addEventListener("change", () => {
       if (profSelect.value === "Employed") {
         customBox.classList.remove("hidden");
@@ -541,19 +500,12 @@
       }
     });
 
-    /* ---------- FIREBASE SMS OTP VERIFICATION ---------- */
-    let confirmationResult = null;
-    let isPhoneVerified = false;
-
-    window.recaptchaVerifier = new RecaptchaVerifier(auth, "recaptcha-container", {
-      size: "invisible"
-    });
-
+    /* ---------- SEND EMAIL OTP VIA GOOGLE APPS SCRIPT ---------- */
     sendOtpBtn.addEventListener("click", async () => {
-      const phone = phoneInput.value.trim();
-      if (!/^[6-9]\d{9}$/.test(phone)) {
+      const email = emailInput.value.trim();
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         statusMsg.className = "text-xs text-center font-semibold text-[#ff5858]";
-        statusMsg.textContent = "Please enter a valid 10-digit mobile number starting with 6-9.";
+        statusMsg.textContent = "Please enter a valid email address first.";
         return;
       }
 
@@ -562,79 +514,84 @@
       statusMsg.textContent = "";
 
       try {
-        confirmationResult = await signInWithPhoneNumber(auth, `+91${phone}`, window.recaptchaVerifier);
-        otpSection.classList.remove("hidden");
-        statusMsg.className = "text-xs text-center font-semibold text-[#10e88a]";
-        statusMsg.textContent = `6-digit OTP sent to +91 ${phone}`;
-        sendOtpBtn.textContent = "Resend OTP";
+        const res = await fetch(GOOGLE_SCRIPT_URL, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ action: "send_otp", email })
+        });
+        const result = await res.json();
+
+        if (result.status === "success") {
+          otpSection.classList.remove("hidden");
+          otpCodeInput.focus();
+          statusMsg.className = "text-xs text-center font-semibold text-[#10e88a]";
+          statusMsg.textContent = result.message;
+          sendOtpBtn.textContent = "Resend OTP";
+        } else {
+          statusMsg.className = "text-xs text-center font-semibold text-[#ff5858]";
+          statusMsg.textContent = result.message || "Failed to send OTP.";
+          sendOtpBtn.textContent = "Send OTP";
+        }
       } catch (err) {
-        console.error(err);
         statusMsg.className = "text-xs text-center font-semibold text-[#ff5858]";
-        statusMsg.textContent = "Could not send OTP. Verify Firebase Phone Auth & Authorized Domains.";
+        statusMsg.textContent = "Network error. Check your Google Apps Script URL.";
         sendOtpBtn.textContent = "Send OTP";
       } finally {
         sendOtpBtn.disabled = false;
       }
     });
 
-    verifyOtpBtn.addEventListener("click", async () => {
-      const code = document.getElementById("otpCode").value.trim();
-      if (code.length !== 6 || !confirmationResult) return;
-
-      verifyOtpBtn.disabled = true;
-      verifyOtpBtn.textContent = "Verifying...";
-
-      try {
-        await confirmationResult.confirm(code);
-        isPhoneVerified = true;
-        otpSection.classList.add("hidden");
-        sendOtpBtn.classList.add("hidden");
-        phoneInput.readOnly = true;
-        verifiedBadge.classList.remove("hidden");
-        verifiedBadge.classList.add("flex");
-        submitBtn.disabled = false;
-        statusMsg.textContent = "";
-      } catch (err) {
-        statusMsg.className = "text-xs text-center font-semibold text-[#ff5858]";
-        statusMsg.textContent = "Incorrect OTP. Please check the SMS and try again.";
-        verifyOtpBtn.disabled = false;
-        verifyOtpBtn.textContent = "Verify";
-      }
-    });
-
-    /* ---------- SUBMIT TO GOOGLE DRIVE (GOOGLE SHEETS) ---------- */
+    /* ---------- VERIFY OTP & SAVE TO GOOGLE DRIVE ---------- */
     document.getElementById("marathonForm").addEventListener("submit", async (e) => {
       e.preventDefault();
-      if (!isPhoneVerified) return;
+
+      if (!/^[6-9]\d{9}$/.test(phoneInput.value.trim())) {
+        statusMsg.className = "text-xs text-center font-semibold text-[#ff5858]";
+        statusMsg.textContent = "Please enter a valid 10-digit mobile number starting with 6-9.";
+        return;
+      }
 
       nameInput.value = formatFullName(nameInput.value);
-
       submitBtn.disabled = true;
-      submitBtn.textContent = "Saving Registration...";
+      submitBtn.textContent = "Verifying & Saving...";
 
       const payload = {
+        action: "verify_and_register",
         name: nameInput.value,
         age: ageInput.value,
-        phone: phoneInput.value,
+        phone: phoneInput.value.trim(),
+        email: emailInput.value.trim().toLowerCase(),
+        otp: otpCodeInput.value.trim(),
         profession: profSelect.value === "Employed" ? formatFullName(customInput.value) : profSelect.value
       };
 
       try {
-        await fetch(GOOGLE_SCRIPT_URL, {
+        const res = await fetch(GOOGLE_SCRIPT_URL, {
           method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(payload)
         });
+        const result = await res.json();
 
-        statusMsg.className = "text-xs text-center font-bold text-[#10e88a]";
-        statusMsg.textContent = "You're registered! Your details are saved to Google Drive.";
-        submitBtn.textContent = "Registration Confirmed ✓";
+        if (result.status === "success") {
+          statusMsg.className = "text-xs text-center font-bold text-[#10e88a]";
+          statusMsg.textContent = result.message;
+          submitBtn.textContent = "Registration Confirmed ✓";
+          otpSection.classList.add("hidden");
+          sendOtpBtn.classList.add("hidden");
+          emailInput.readOnly = true;
+          phoneInput.readOnly = true;
+        } else {
+          statusMsg.className = "text-xs text-center font-semibold text-[#ff5858]";
+          statusMsg.textContent = result.message || "OTP verification failed.";
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Verify OTP & Complete Registration";
+        }
       } catch (err) {
         statusMsg.className = "text-xs text-center font-semibold text-[#ff5858]";
         statusMsg.textContent = "Network error while saving to Drive. Please try again.";
         submitBtn.disabled = false;
-        submitBtn.textContent = "Complete Registration";
+        submitBtn.textContent = "Verify OTP & Complete Registration";
       }
     });
   </script>
