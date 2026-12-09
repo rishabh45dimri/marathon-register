@@ -38,7 +38,7 @@
       width: 420px;
       height: 420px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(16, 232, 138, 0.14) 0%, rgba(255, 88, 88, 0.06) 45%, transparent 70%);
+      background: radial-gradient(circle, rgba(16, 232, 138, 0.11) 0%, rgba(255, 88, 88, 0.05) 45%, transparent 70%);
       pointer-events: none;
       transform: translate(-50%, -50%);
       z-index: 5;
@@ -85,46 +85,34 @@
       cursor: not-allowed;
     }
 
-    /* Translucent Frosted Glass Registration Card */
     .alpine-card {
-      background: linear-gradient(145deg, rgba(16, 24, 34, 0.38), rgba(10, 16, 24, 0.24));
-      backdrop-filter: blur(20px) saturate(140%);
-      -webkit-backdrop-filter: blur(20px) saturate(140%);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      background: rgba(20, 28, 36, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65);
     }
 
-    /* Translucent Glass Form Inputs */
     .alpine-input {
-      background: rgba(10, 16, 24, 0.36);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.26);
-      color: #ffffff;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-    }
-    .alpine-input::placeholder {
-      color: rgba(226, 232, 240, 0.72);
+      background: rgba(11, 16, 22, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #fff;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .alpine-input:focus {
       outline: none;
-      background: rgba(10, 16, 24, 0.56);
       border-color: var(--mint);
-      box-shadow: 0 0 0 3px rgba(16, 232, 138, 0.22);
-    }
-    .alpine-input option {
-      background-color: #141c24;
-      color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(16, 232, 138, 0.18);
     }
 
     .depth-blur-text {
       filter: blur(1.4px);
-      opacity: 0.82;
+      opacity: 0.72;
       transition: filter 0.35s ease, opacity 0.35s ease;
     }
     .depth-blur-text:hover {
       filter: blur(0px);
-      opacity: 1;
+      opacity: 0.96;
     }
   </style>
 </head>
@@ -132,16 +120,16 @@
 
   <div id="cursor-glow" class="hidden md:block"></div>
 
-  <!-- ================= HERO SECTION (CHINYALISAUR BACKDROP) ================= -->
+  <!-- ================= HERO SECTION ================= -->
   <section id="hero" class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
 
     <div id="layer-bg" class="parallax-layer absolute inset-0 -z-20 scale-110">
       <img
-        src="chinyalisaur.jpg"
-        alt="Chinyalisaur Valley and Airstrip, Uttarkashi"
-        class="w-full h-full object-cover object-center brightness-95 contrast-105"
+        src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85"
+        alt="Uttarkashi Himalayan Mountain Peaks"
+        class="w-full h-full object-cover object-center brightness-90 contrast-105"
       />
-      <div class="absolute inset-0 bg-gradient-to-b from-[#0f172a]/50 via-black/15 to-[#141c24]"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-[#334b5c]/55 via-transparent to-[#141c24]"></div>
     </div>
 
     <!-- Top Header: YUYUTSU Logo + Event Location & Organizer -->
@@ -157,23 +145,23 @@
           </a>
 
           <div class="flex flex-col gap-1">
-            <div class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-white bg-black/35 backdrop-blur-md px-3 py-1 rounded-full border border-white/25 w-fit">
+            <div class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-white bg-black/40 backdrop-blur-md px-3 py-1 rounded-full border border-white/15 w-fit">
               <svg class="w-3.5 h-3.5 text-[#10e88a] shrink-0" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
               </svg>
               <span>Chinyalisaur, Uttarkashi</span>
             </div>
 
-            <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-amber-300 pl-1 drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
+            <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-amber-300/95 pl-1 drop-shadow">
               Organizer: <span class="text-white">YUYUTSU</span>
             </p>
           </div>
         </div>
 
-        <nav class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm font-semibold tracking-wide text-white drop-shadow">
+        <nav class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm font-semibold tracking-wide text-white/95">
           <a href="#track-info" class="hover:text-[#10e88a] transition">Detailed track</a>
           <a href="#heroes" class="hidden sm:inline hover:text-[#10e88a] transition">Heroes</a>
-          <a href="#register" class="px-4 py-2 rounded-full bg-white/20 backdrop-blur-md border border-white/30 hover:bg-[#10e88a] hover:text-[#141c24] hover:border-[#10e88a] transition font-bold">
+          <a href="#register" class="px-4 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 hover:bg-[#10e88a] hover:text-[#141c24] hover:border-[#10e88a] transition font-bold">
             Register Now
           </a>
         </nav>
@@ -182,8 +170,8 @@
 
     <!-- Left Vertical Editorial Spine -->
     <div class="hidden md:flex fixed left-6 top-36 z-20 flex-col items-center gap-4 pointer-events-none">
-      <div class="w-px h-10 bg-white/50"></div>
-      <p class="vertical-text text-[11px] font-bold tracking-[0.25em] uppercase text-white/90 drop-shadow">
+      <div class="w-px h-10 bg-white/40"></div>
+      <p class="vertical-text text-[11px] font-bold tracking-[0.25em] uppercase text-white/80">
         YUYUTSU Trail • Chinyalisaur 2026
       </p>
     </div>
@@ -193,16 +181,16 @@
 
       <div class="lg:col-span-7 relative flex flex-col items-center lg:items-start">
         <div id="layer-mid" class="parallax-layer depth-blur-text select-none mb-2 lg:ml-14 text-center lg:text-left">
-          <p class="display-font text-2xl sm:text-4xl font-extrabold text-white leading-tight drop-shadow-[0_4px_12px_rgba(0,0,0,0.6)]">
+          <p class="display-font text-2xl sm:text-4xl font-extrabold text-white leading-tight drop-shadow">
             Bhagirathi Valley<br />Upper Ridge
           </p>
           <div class="hidden sm:flex flex-col items-center w-6 mt-1 mx-auto lg:mx-16">
-            <div class="w-0.5 h-12 bg-white/75"></div>
-            <div class="w-3 h-3 rounded-full border-2 border-white"></div>
+            <div class="w-0.5 h-12 bg-white/60"></div>
+            <div class="w-3 h-3 rounded-full border-2 border-white/80"></div>
           </div>
         </div>
 
-        <div id="layer-fg" class="parallax-layer relative w-full max-w-md sm:max-w-lg rounded-2xl overflow-hidden shadow-2xl border border-white/25 group">
+        <div id="layer-fg" class="parallax-layer relative w-full max-w-md sm:max-w-lg rounded-2xl overflow-hidden shadow-2xl border border-white/20 group">
           <img
             src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1200&q=85"
             alt="Trail runner crossing rocky mountain ridge"
@@ -210,7 +198,7 @@
           />
           <div class="absolute inset-0 bg-gradient-to-t from-[#141c24] via-transparent to-transparent opacity-85"></div>
           <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs">
-            <span class="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md text-white font-semibold border border-white/20">
+            <span class="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md text-white font-semibold border border-white/15">
               Mountain Trail Marathon
             </span>
             <span class="text-[#10e88a] font-bold tracking-wider uppercase">Uttarkashi, UK</span>
@@ -221,7 +209,7 @@
       <!-- Right Elevation Checkpoint Selector -->
       <div class="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left">
         <div id="checkpoint-box" class="parallax-layer relative">
-          <h1 id="peak-name" class="display-font text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)]">
+          <h1 id="peak-name" class="display-font text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.05] drop-shadow-md">
             Chinyalisaur<br />Crest
           </h1>
 
@@ -237,11 +225,11 @@
             </button>
           </div>
 
-          <p id="peak-desc" class="mt-3 text-xs sm:text-sm text-white max-w-xs font-medium drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)]">
-            High-altitude pine & rock trail overlooking the Chinyalisaur valley & airstrip.
+          <p id="peak-desc" class="mt-3 text-xs sm:text-sm text-white/85 max-w-xs font-medium">
+            High-altitude pine & rock trail overlooking the Tehri reservoir basin.
           </p>
 
-          <svg class="hidden lg:block w-36 h-24 mt-2 text-white/85" viewBox="0 0 140 90" fill="none">
+          <svg class="hidden lg:block w-36 h-24 mt-2 text-white/75" viewBox="0 0 140 90" fill="none">
             <path d="M 35 2 Q 45 55 5 88" stroke="currentColor" stroke-width="1.8" class="altitude-curve" />
           </svg>
         </div>
@@ -295,25 +283,25 @@
     </div>
   </section>
 
-  <!-- ================= TRANSLUCENT EMAIL OTP REGISTRATION SECTION ================= -->
-  <section id="register" class="relative py-16 sm:py-24 px-4 sm:px-8 bg-cover bg-center bg-fixed"
-    style="background-image: linear-gradient(to bottom, #141c24, rgba(15, 23, 34, 0.35), #141c24), url('chinyalisaur.jpg');">
+  <!-- ================= EMAIL OTP REGISTRATION SECTION ================= -->
+  <section id="register" class="relative py-16 sm:py-24 px-4 sm:px-8 bg-cover bg-center"
+    style="background-image: linear-gradient(to bottom, #141c24, rgba(20,28,36,0.88), #141c24), url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=80');">
 
     <div class="max-w-xl mx-auto alpine-card rounded-2xl p-6 sm:p-10">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#10e88a] drop-shadow">YUYUTSU Official Entry</span>
-        <span class="text-xs px-3 py-1 rounded-full bg-black/35 backdrop-blur-md border border-white/20 text-white font-medium">Chinyalisaur, Uttarkashi</span>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#10e88a]">YUYUTSU Official Entry</span>
+        <span class="text-xs px-3 py-1 rounded-full bg-white/10 text-white/80 font-medium">Chinyalisaur, Uttarkashi</span>
       </div>
 
-      <h2 class="display-font text-2xl sm:text-3xl font-extrabold text-white drop-shadow">Runner Registration</h2>
-      <p class="text-xs sm:text-sm text-slate-100/90 mt-1 mb-7 drop-shadow-sm">
+      <h2 class="display-font text-2xl sm:text-3xl font-extrabold text-white">Runner Registration</h2>
+      <p class="text-xs sm:text-sm text-slate-300 mt-1 mb-7">
         Verify your email via 6-digit OTP and enter your contact details to save your slot.
       </p>
 
       <form id="marathonForm" class="space-y-5">
         <!-- 1. Full Name (Auto-trimmed & Auto-capitalized) -->
         <div>
-          <label for="name" class="block text-xs font-bold uppercase tracking-wider text-white/95 mb-2 drop-shadow-sm">
+          <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Full Name
           </label>
           <input type="text" id="name" required placeholder="e.g. Rohan Rawat"
@@ -322,7 +310,7 @@
 
         <!-- 2. Age (Positive Numbers Only) -->
         <div>
-          <label for="age" class="block text-xs font-bold uppercase tracking-wider text-white/95 mb-2 drop-shadow-sm">
+          <label for="age" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Age
           </label>
           <input type="number" id="age" min="1" max="110" required placeholder="Enter positive age (e.g. 24)"
@@ -331,7 +319,7 @@
 
         <!-- 3. Phone Number (10-digit valid mobile saved to Sheet) -->
         <div>
-          <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-white/95 mb-2 drop-shadow-sm">
+          <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Phone Number (+91)
           </label>
           <input type="tel" id="phone" maxlength="10" pattern="[6-9][0-9]{9}" required
@@ -341,32 +329,32 @@
 
         <!-- 4. Email Address + Send OTP Button -->
         <div>
-          <label for="email" class="block text-xs font-bold uppercase tracking-wider text-white/95 mb-2 drop-shadow-sm">
+          <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Email Address (For OTP Verification)
           </label>
           <div class="flex flex-col sm:flex-row gap-2.5">
             <input type="email" id="email" required placeholder="you@example.com"
               class="alpine-input flex-1 px-4 py-3.5 rounded-lg text-sm" />
             <button type="button" id="sendOtpBtn"
-              class="px-5 py-3.5 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-[#10e88a] text-[#141c24] hover:brightness-110 transition shrink-0 shadow-md">
+              class="px-5 py-3.5 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-[#10e88a] text-[#141c24] hover:brightness-110 transition shrink-0">
               Send OTP
             </button>
           </div>
         </div>
 
         <!-- 5. 6-Digit Email OTP Input Box (Revealed once OTP is sent) -->
-        <div id="otpSection" class="hidden p-4 rounded-xl bg-black/35 backdrop-blur-md border border-[#10e88a]/50 space-y-2.5">
+        <div id="otpSection" class="hidden p-4 rounded-xl bg-black/40 border border-[#10e88a]/40 space-y-2.5">
           <label for="otpCode" class="block text-xs font-semibold text-[#10e88a]">
             Enter 6-Digit OTP Sent to Your Email
           </label>
           <input type="text" id="otpCode" maxlength="6" inputmode="numeric" placeholder="••••••"
             class="alpine-input w-full px-4 py-3 rounded-lg text-center tracking-[0.5em] font-bold text-base" />
-          <p class="text-[11px] text-slate-200">Check your inbox (or spam folder) and enter the 6-digit code above.</p>
+          <p class="text-[11px] text-slate-400">Check your inbox (or spam folder) and enter the 6-digit code above.</p>
         </div>
 
         <!-- 6. Current Profession (Conditional Text Box) -->
         <div>
-          <label for="professionSelect" class="block text-xs font-bold uppercase tracking-wider text-white/95 mb-2 drop-shadow-sm">
+          <label for="professionSelect" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Current Profession
           </label>
           <select id="professionSelect" required class="alpine-input w-full px-4 py-3.5 rounded-lg text-sm">
@@ -378,7 +366,7 @@
         </div>
 
         <div id="customProfessionBox" class="hidden">
-          <label for="customProfession" class="block text-xs font-bold uppercase tracking-wider text-white/95 mb-2 drop-shadow-sm">
+          <label for="customProfession" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
             Specify Your Profession
           </label>
           <input type="text" id="customProfession" placeholder="e.g. Software Engineer, Doctor, Teacher"
@@ -391,7 +379,7 @@
           Verify OTP & Complete Registration
         </button>
 
-        <p id="statusMsg" class="text-xs text-center font-semibold pt-1 drop-shadow"></p>
+        <p id="statusMsg" class="text-xs text-center font-semibold pt-1"></p>
       </form>
     </div>
   </section>
@@ -412,11 +400,12 @@
 
   <!-- ================= SCRIPTS: PARALLAX + EMAIL OTP + GOOGLE DRIVE ================= -->
   <script>
+    // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyDjm6cDWj_JwNv6mD4Ufpe4QA4LRQGzZEtkKBNrqieoFM9w2kgfUCr9Gez3JHUlgPr/exec";
 
     /* ---------- INTERACTIVE CHECKPOINT SLIDER ---------- */
     const checkpoints = [
-      { name: "Chinyalisaur<br />Crest", elev: "2231 mt.", desc: "High-altitude pine & rock trail overlooking the Chinyalisaur valley & airstrip." },
+      { name: "Chinyalisaur<br />Crest", elev: "2231 mt.", desc: "High-altitude pine & rock trail overlooking the Tehri reservoir basin." },
       { name: "Dharasu<br />Ridge", elev: "1940 mt.", desc: "Steep mountain switchbacks along the Bhagirathi river valley." },
       { name: "Uttarkashi<br />Summit", elev: "2680 mt.", desc: "Panoramic Garhwal Himalayan ridge line and final descent." }
     ];
@@ -527,7 +516,6 @@
       try {
         const res = await fetch(GOOGLE_SCRIPT_URL, {
           method: "POST",
-          redirect: "follow",
           headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify({ action: "send_otp", email })
         });
@@ -580,7 +568,6 @@
       try {
         const res = await fetch(GOOGLE_SCRIPT_URL, {
           method: "POST",
-          redirect: "follow",
           headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(payload)
         });
