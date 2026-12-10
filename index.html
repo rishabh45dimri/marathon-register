@@ -397,6 +397,16 @@
           <input type="text" id="customProfession" data-i18n-placeholder="phCustomProf" placeholder="e.g. Software Engineer, Doctor, Teacher"
             class="alpine-input w-full px-4 py-3.5 rounded-lg text-sm" />
         </div>
+        <!-- 7. Mandatory Liability & Risk Waiver Checkbox -->
+        <div class="p-3.5 rounded-lg bg-black/35 backdrop-blur-md border border-white/20">
+          <label for="waiverCheck" class="flex items-start gap-3 cursor-pointer select-none">
+            <input type="checkbox" id="waiverCheck" required
+              class="mt-1 h-4 w-4 shrink-0 rounded border-white/30 bg-black/50 accent-[#10e88a] cursor-pointer" />
+            <span data-i18n="waiverText" class="text-xs leading-relaxed text-slate-100/95">
+              Participants enter the race at their own risk. The organizing committee shall not be held liable for any injury, illness, or other adverse event that may occur during the event. All participants are responsible for their own fitness, preparation, and judgment on race day.
+            </span>
+          </label>
+        </div>
 
         <!-- Submit Button -->
         <button type="submit" id="submitBtn" disabled data-i18n="btnSubmit"
@@ -481,6 +491,7 @@
         errInvalidEmail: "Please enter a valid email address first.",
         errInvalidPhone: "Please enter a valid 10-digit mobile number starting with 6-9.",
         errNetwork: "Network error. Please check your connection and try again.",
+        waiverText: "Participants enter the race at their own risk. The organizing committee shall not be held liable for any injury, illness, or other adverse event that may occur during the event. All participants are responsible for their own fitness, preparation, and judgment on race day.",
         checkpoints: [
           { name: "Chinyalisaur<br />Crest", elev: "2231 mt.", desc: "High-altitude pine & rock trail overlooking the Tehri reservoir basin." },
           { name: "Dharasu<br />Ridge", elev: "1940 mt.", desc: "Steep mountain switchbacks along the Bhagirathi river valley." },
@@ -537,6 +548,7 @@
         errInvalidEmail: "कृपया पहले एक मान्य ईमेल पता दर्ज करें।",
         errInvalidPhone: "कृपया 6-9 से शुरू होने वाला 10-अंकीय मान्य मोबाइल नंबर दर्ज करें।",
         errNetwork: "नेटवर्क त्रुटि। कृपया अपना इंटरनेट जांचें और पुनः प्रयास करें।",
+        waiverText: "प्रतिभागी अपनी स्वयं की जोखिम पर दौड़ में भाग ले रहे हैं। आयोजन के दौरान होने वाली किसी भी चोट, बीमारी या अन्य प्रतिकूल घटना के लिए आयोजन समिति उत्तरदायी नहीं होगी। सभी प्रतिभागी दौड़ के दिन अपनी फिटनेस, तैयारी और निर्णय के लिए स्वयं जिम्मेदार हैं।",
         checkpoints: [
           { name: "चिन्यालीसौड़<br />शिखर", elev: "2231 मी.", desc: "चिन्यालीसौड़ घाटी और टिहरी झील क्षेत्र के ऊपर ऊँचाई वाला चीड़ और पथरीला मार्ग।" },
           { name: "धरासू<br />पर्वत कटक", elev: "1940 मी.", desc: "भागीरथी नदी घाटी के साथ खड़ी पहाड़ी चढ़ाई और मोड़।" },
@@ -659,10 +671,18 @@
       phoneInput.value = phoneInput.value.replace(/\D/g, "").slice(0, 10);
     });
 
+    const waiverCheck = document.getElementById("waiverCheck");
+
+    function updateSubmitState() {
+      submitBtn.disabled = !(otpCodeInput.value.length === 6 && waiverCheck.checked);
+    }
+
     otpCodeInput.addEventListener("input", () => {
       otpCodeInput.value = otpCodeInput.value.replace(/\D/g, "").slice(0, 6);
-      submitBtn.disabled = otpCodeInput.value.length !== 6;
+      updateSubmitState();
     });
+
+    waiverCheck.addEventListener("change", updateSubmitState);
 
     profSelect.addEventListener("change", () => {
       if (profSelect.value === "Employed") {
